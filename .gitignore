@@ -3,3 +3,5 @@ backups/
 projects/
 shell-snapshots/
 settings.json
+.claude/
+plugins/
